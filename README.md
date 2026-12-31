@@ -1,6 +1,25 @@
 # Hi, I'm Kimberly 👋
 
-I build test automation with Playwright and Cypress.
+I build test automation with Playwright and Cypress, and tools that check whether those tests catch real bugs.
+
+## 🔍 Featured: [QA Skills for Claude Code](https://github.com/TzolkinB/skills)
+
+[![validate](https://github.com/TzolkinB/skills/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/TzolkinB/skills/actions/workflows/validate.yml)
+
+**Know which passing tests protect you.** AI can write tests that pass without checking anything real. These skills help you find them.
+
+| When you're asking… | Run |
+|---|---|
+| Would this passing test notice a bug? | [`/audit-test`](https://github.com/TzolkinB/skills/blob/main/skills/audit-test/SKILL.md) breaks the code on purpose, then runs the test |
+| What did my tests miss? | [`/coverage-review`](https://github.com/TzolkinB/skills/blob/main/skills/coverage-review/SKILL.md) finds missing cases and weak assertions |
+| Is this PR ready to ship? | [`/gate`](https://github.com/TzolkinB/skills/blob/main/skills/gate/SKILL.md) turns the test evidence into an advisory `ship`, `canary` or `hold` |
+
+```
+/plugin marketplace add TzolkinB/skills
+/plugin install kimbell-skills@kimbell
+```
+
+## 🧪 Test suites
 
 | Project | What it is | CI |
 |---|---|---|
