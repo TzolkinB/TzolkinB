@@ -1,4 +1,4 @@
-# Hi, I'm Kimberly 👋
+# Hi, I'm Kim 👋
 
 I build test automation with Playwright and Cypress, and tools that check whether those tests catch real bugs.
 
